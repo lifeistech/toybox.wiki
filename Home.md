@@ -1,1 +1,2 @@
-Welcome to the toybox wiki!
+- [コーディング規約](https://github.com/lifeistech/toybox/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
+  - 理解しやすくするために、意識していることが書かれてます。コードのサンプルを作成時もこちらをご覧ください。
