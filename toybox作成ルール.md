@@ -1,6 +1,34 @@
 ## ファイル構成
-ホームディレクトリの中に1snippetにつき1project作成しています。
-新しくsnippetを作成する場合は、mainからブランチを切って新しくprojectを作成して下さい。
+- プロジェクトのルートディレクトリの中に1toyにつき1project作成
+- 新しくtoyを作成する場合は、mainからブランチを切って新しくprojectを作成
 
+## ブランチの命名規則
+- `main`
+- `feature/hogehgoe`
+- `fix/hogehoge`
+
+
+## コミットの単位
+- プロジェクト作成とコードを書く部分は分ける
+- 複数の機能がある場合は機能もコミットを分ける
+
+
+## コミットメッセージ
+- `feat:hogehoge(nihongo)`
+- `fix:hogehoge(nihongo)`
+- `remove:hogehoge(nihongo)`
+- `refactor:hogehoge(nihongo)`
+- 実務では英語を求められる場合もあるが、日本語で良い
+
+
+## PR
+- 完成していないものはdraft pull requestにする
+- reviewerは@nokonoko2057, @masakazozaki, @kyoya1123を指定
+- タイトルはわかりやすく
+- mergeは全員のApproveが出てから
+- reviewで指摘された箇所を直したら、直した旨をメンションしてコメント
+
+
+## コーディング規約
 - [コーディング規約](https://github.com/lifeistech/toybox/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
   - 理解しやすくするために、意識していることが書かれてます。コードのサンプルを作成時もこちらをご覧ください。
