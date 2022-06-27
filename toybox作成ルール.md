@@ -3,10 +3,9 @@
 - 新しくtoyを作成する場合は、mainからブランチを切って新しくprojectを作成
 
 ## ブランチの命名規則
-- ブランチを切る時は、チケット番号をブランチ名に含める
 - `main`
-- `feature-10/hogehgoe`
-- `fix-10/hogehoge`
+- `feature/hogehgoe`
+- `fix/hogehoge`
 
 
 ## コミットの単位
@@ -25,6 +24,7 @@
 ## PR
 - 完成していないものはdraft pull requestにする
 - reviewerは@nokonoko2057, @masakazozaki, @kyoya1123を指定
+- developmentにissueを指定
 - タイトルはわかりやすく
 - mergeは全員のApproveが出てから
 - reviewで指摘された箇所を直したら、直した旨をメンションしてコメント
