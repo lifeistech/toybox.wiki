@@ -1,5 +1,3 @@
-# toybox作成ルール
-
 ## ファイル構成
 ホームディレクトリの中に1snippetにつき1project作成しています。
 新しくsnippetを作成する場合は、mainからブランチを切って新しくprojectを作成して下さい。
