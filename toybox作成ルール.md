@@ -3,9 +3,10 @@
 - 新しくtoyを作成する場合は、mainからブランチを切って新しくprojectを作成
 
 ## ブランチの命名規則
+- ブランチを切る時は、チケット番号をブランチ名に含める
 - `main`
-- `feature/hogehgoe`
-- `fix/hogehoge`
+- `feature/hogehgoe/#10`
+- `fix/hogehoge/#10`
 
 
 ## コミットの単位
