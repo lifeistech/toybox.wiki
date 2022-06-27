@@ -5,8 +5,8 @@
 ## ブランチの命名規則
 - ブランチを切る時は、チケット番号をブランチ名に含める
 - `main`
-- `feature/hogehgoe/#10`
-- `fix/hogehoge/#10`
+- `feature-10/hogehgoe`
+- `fix-10/hogehoge`
 
 
 ## コミットの単位
