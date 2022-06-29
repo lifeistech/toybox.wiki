@@ -23,12 +23,12 @@
 
 ## PR
 - 完成していないものはdraft pull requestにする
-- reviewerは@nokonoko2057, @masakazozaki, @kyoya1123を指定
+- reviewerは`@nokonoko2057`, `@masakazozaki`, `@kyoya1123`を指定
 - developmentにissueを指定
 - タイトルはわかりやすく
 - mergeは全員のApproveが出てから
 - reviewで指摘された箇所を直したら、直した旨をメンションしてコメント
-
+- 完成していないPRはDraft PRにしてPRにする
 
 ## コーディング規約
 - [コーディング規約](https://github.com/lifeistech/toybox/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
