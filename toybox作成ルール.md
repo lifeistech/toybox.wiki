@@ -1,11 +1,16 @@
 ## ファイル構成
 - プロジェクトのルートディレクトリの中に1toyにつき1project作成
-- 新しくtoyを作成する場合は、mainからブランチを切って新しくprojectを作成
+- 新しくtoyを作成する場合
+  - mainからブランチを切って新しくprojectを作成
+  - プロジェクト名は大文字ではじめる
 
 ## ブランチの命名規則
-- `main`
-- `feature/hogehgoe`
-- `fix/hogehoge`
+| ブランチ名 | 命名規則 |
+| --- | --- |
+| `main` |  |
+| `feature/hogehgoe` | 機能追加 |
+| `fix/hogehoge` | 不具合修正 |
+
 
 
 ## コミットの単位
