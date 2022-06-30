@@ -29,6 +29,7 @@
 - mergeは全員のApproveが出てから
 - reviewで指摘された箇所を直したら、直した旨をメンションしてコメント
 - 完成していないPRはDraft PRにしてPRにする
+- 見た目に関する議論ではスクリーンショットを貼る
 
 ## コーディング規約
 - [コーディング規約](https://github.com/lifeistech/toybox/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
