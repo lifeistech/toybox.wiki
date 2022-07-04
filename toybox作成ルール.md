@@ -29,13 +29,17 @@
 
 ## PR
 - 完成していないものはdraft pull requestにする
-- reviewerは`@nokonoko2057`, `@masakazozaki`, `@kyoya1123`を指定
+- reviewerは
+  - コードを書く場合 `@nokonoko2057`, `@masakazozaki`, `@kyoya1123`を指定
+  - README, コメントを書く場合 `@masakazozaki`, `@kyoya1123`を指定
+  - 2日以上reviewされない場合はslackでメンション 
 - developmentにissueを指定
 - タイトルはわかりやすく
 - mergeは全員のApproveが出てから
-- reviewで指摘された箇所を直したら、直した旨をメンションしてコメント
+- reviewで指摘された箇所を直したら、修正完了した事をreviewerにメンションしてコメント(指摘のコメントに対して個別に対応した事を報告する)
 - 完成していないPRはDraft PRにしてPRにする
 - 見た目に関する議論ではスクリーンショットを貼る
+- reviewerは、最後にapproveした人がmerge
 
 ## コーディング規約
 - [コーディング規約](https://github.com/lifeistech/toybox/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
