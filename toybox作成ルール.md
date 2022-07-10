@@ -29,6 +29,8 @@
 
 ## PR
 - 完成していないものはdraft pull requestにする
+- PROpenの前にstoryboardはibtool --upgradeをかけておいて綺麗にしておく
+  - `% find . -name "*.storyboard" | xargs -IFILE xcrun ibtool --upgrade FILE --write FILE`
 - reviewerは
   - コードを書く場合 `@nokonoko2057`, `@masakazozaki`, `@kyoya1123`を指定
   - README, コメントを書く場合 `@masakazozaki`, `@kyoya1123`を指定
